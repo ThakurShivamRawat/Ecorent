@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <text x="50" y="58" font-family="system-ui, sans-serif" font-weight="900" font-size="65" fill="#00e5ff" dominant-baseline="middle" text-anchor="middle" filter="url(#glow)">ER</text>
+</svg>
