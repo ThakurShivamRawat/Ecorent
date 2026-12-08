@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Environment secrets
+.env
+.env.local
+.env.*.local
+
+# Logs and test artifacts
+*.log
+npm-debug.log*
+coverage/
+.vitest/
